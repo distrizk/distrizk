@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=distrizk&label=.&color=181818&style=flat-square" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github.com/user-attachments/assets/2e3277d5-5863-4743-a0ff-fde9b8f468c2" />
+<img width="300" src="Screenshot 2026-12-14 142246.png" />  
 </p>
 
 <p align="center">
